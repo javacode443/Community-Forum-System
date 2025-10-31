@@ -1,0 +1,92 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   lianjiemingcheng 普  -->
+    <view class="item-box">
+        <view class="item-label">链接名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.lianjiemingcheng==true}}"  placeholder="链接名称" model:value="{{lianjiemingcheng}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadyouqinglianjietu">
+    <view   class="item-label">友情链接图</view>
+    <image  src="{{youqinglianjietuPath?youqinglianjietuPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+
+    <!-- 无   lianjieming 普  -->
+    <view class="item-box">
+        <view class="item-label">链接名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.lianjieming==true}}"  placeholder="链接名" model:value="{{lianjieming}}" />
+    </view>
+
+
+    <!-- 无   xianshishunxu 普  -->
+    <view class="item-box">
+        <view class="item-label">显示顺序</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xianshishunxu==true}}"  placeholder="显示顺序" model:value="{{xianshishunxu}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">创建时间</view>
+        <view class="down-item-picker"  bindtap="onchuangjianshijianTap">
+            <view class="down-item-picker-text">         {{chuangjianshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showchuangjianshijian}}" bind:dateHandler="chuangjianshijianTap"></com-date>
+    <view class="item-box"  >
+        <view class="item-label">更新时间</view>
+        <view class="down-item-picker"  bindtap="ongengxinshijianTap">
+            <view class="down-item-picker-text">         {{gengxinshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showgengxinshijian}}" bind:dateHandler="gengxinshijianTap"></com-date>
+
+    <!-- 无   storeupnum 普  -->
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

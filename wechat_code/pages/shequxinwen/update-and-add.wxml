@@ -1,0 +1,78 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   biaoti 普  -->
+    <view class="item-box">
+        <view class="item-label">标题</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.biaoti==true}}"  placeholder="标题" model:value="{{biaoti}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadtupian">
+    <view   class="item-label">图片</view>
+    <image  src="{{tupianPath?tupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+
+    <!-- 无   leixing 普  -->
+    <view class="item-box">
+        <view class="item-label">类型</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.leixing==true}}"  placeholder="类型" model:value="{{leixing}}" />
+    </view>
+
+    <com-edit></com-edit>
+    <view class="item-box">
+        <view class="item-label">发布日期</view>
+        <picker   class="down-item-picker"    mode="date" value="{{faburiqi}}"  bindchange="faburiqiChange" >
+            <view class="down-item-picker-text">  {{faburiqi}}</view>
+        </picker>
+    </view>
+
+
+    <!-- 无   storeupnum 普  -->
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+<view class="item-box"  >
+    <view class="item-label">简介</view>
+
+    <textarea model:value="{{jianjie}}" placeholder="简介"     data-info="{{jianjie}}" maxlength="300" id="jianjie"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
